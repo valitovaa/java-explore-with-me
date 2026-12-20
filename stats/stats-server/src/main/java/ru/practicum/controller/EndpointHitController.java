@@ -1,6 +1,5 @@
 package ru.practicum.controller;
 
-import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,10 +11,13 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 @RestController
-@RequiredArgsConstructor
 public class EndpointHitController {
 
     private final EndpointHitService hitService;
+
+    public EndpointHitController(EndpointHitService hitService) {
+        this.hitService = hitService;
+    }
 
     @PostMapping("/hit")
     public ResponseEntity<Void> saveHit(@RequestBody EndpointHitDto dto) {

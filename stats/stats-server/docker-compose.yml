@@ -1,7 +1,7 @@
 services:
   stats-server:
     ports:
-      - "9093:9093"
+      - "9090:9090"
     depends_on:
       - stats-db
     environment:

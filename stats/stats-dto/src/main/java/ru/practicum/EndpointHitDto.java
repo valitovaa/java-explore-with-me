@@ -8,7 +8,6 @@ import java.time.LocalDateTime;
 
 @Data
 @NoArgsConstructor
-@Getter
 public class EndpointHitDto {
     String app;
     String uri;
