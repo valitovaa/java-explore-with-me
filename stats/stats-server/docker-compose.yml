@@ -1,0 +1,11 @@
+services:
+  stats-server:
+    ports:
+      - "9093:9093"
+    depends_on:
+      - stats-db
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+
+  stats-db:
+    image: postgres:16.1
