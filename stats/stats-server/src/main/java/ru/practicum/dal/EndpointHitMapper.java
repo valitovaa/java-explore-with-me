@@ -1,8 +1,10 @@
 package ru.practicum.dal;
 
+import org.springframework.stereotype.Component;
 import ru.practicum.EndpointHitDto;
 import ru.practicum.model.EndpointHit;
 
+@Component
 public class EndpointHitMapper {
 
     public EndpointHit toEntity(EndpointHitDto dto) {
