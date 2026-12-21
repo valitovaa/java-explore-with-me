@@ -2,7 +2,7 @@ services:
   stats-server:
     build: ./stats/stats-server
     ports:
-      - "9093:9093"
+      - "9093:9090"
     depends_on:
       - stats-db
     environment:
