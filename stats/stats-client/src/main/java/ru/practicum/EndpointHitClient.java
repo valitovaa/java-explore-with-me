@@ -3,6 +3,9 @@ package ru.practicum;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.client.RestTemplate;
 
+import java.time.LocalDateTime;
+import java.util.List;
+
 public class EndpointHitClient extends BaseClient {
 
 
@@ -15,6 +18,7 @@ public class EndpointHitClient extends BaseClient {
     }
 
 
-
-
+    public ResponseEntity<Object> getStats(LocalDateTime start, LocalDateTime end, List<String> uris, boolean unique) {
+        return get("", start, end, uris, unique);
+    }
 }
